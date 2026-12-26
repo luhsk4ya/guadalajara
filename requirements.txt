@@ -1,0 +1,10 @@
+﻿--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+ultralytics
+PySide6
+mss
+pynput
+numpy
+opencv-python
+pyinstaller

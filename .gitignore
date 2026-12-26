@@ -1,0 +1,11 @@
+.venv/
+_internal/
+build/
+dist/
+profiles/
+__pycache__/
+*.py[cod]
+*.pt
+*.log
+*.zip
+guadalajara.exe
